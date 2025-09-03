@@ -1,0 +1,19 @@
+# Environnement Python
+venv/
+__pycache__/
+*.pyc
+
+# Fichiers de données
+data/raw/
+data/processed/
+
+# Logs
+*.log
+
+# Fichiers temporaires
+*.swp
+*.tmp
+
+# JDBC / drivers
+*.jar
+*.tgz
